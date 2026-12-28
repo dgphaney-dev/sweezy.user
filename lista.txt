@@ -1,0 +1,4 @@
+# Coloque um username por linha abaixo para testar no modo [9] txt
+sweezy
+sweezy_br
+exemplo123
